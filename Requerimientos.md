@@ -16,3 +16,13 @@ Cualquier navegador puede funcionar, sin embargo, se sugieren las opciones más 
 
 ### Herramientos de desarrollo
 Si se tiene pensado desarrollar, será muy recomendable instalar un editor de texto adecuado. En el desarrollo del proyecto se utilizó [Visual Studio Code](https://code.visualstudio.com/)
+
+## Tabla de contenidos
+| Wiki |
+| ---- |
+| [Requerimientos](https://github.com/ricardo2728814/fersi/wiki/Requerimientos) |
+| [Instalación](https://github.com/ricardo2728814/fersi/wiki/Instalaci%C3%B3n) |
+| [Configuración](https://github.com/ricardo2728814/fersi/wiki/Configuraci%C3%B3n) |
+| [Uso](https://github.com/ricardo2728814/fersi/wiki/Uso) |
+| [Contribución](https://github.com/ricardo2728814/fersi/wiki/Contribuci%C3%B3n) |
+| [Roadmap](https://github.com/ricardo2728814/fersi/wiki/Roadmap) |
