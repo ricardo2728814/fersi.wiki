@@ -3,6 +3,7 @@ Para poder utilizar la página web, favor de seguir las indicaciones de [Requeri
 
 ## Notas
 La versión que actualmente se encuentra en este repositorio está limitada, por motivos de seguridad no posee conexiones a la base de datos de la empresa y hace uso de servicios mock. Todos los cambios que se hagan dentro del sistema serán borrados al refrescar la página, para iniciar sesión no se hace ninguna validación, (se puede ingresar cualquier cuenta y contraseña).
+
 Si pertenece a _Fersi_, contactar a un superior sobre el estado actual de la versión de producción.
 
 
